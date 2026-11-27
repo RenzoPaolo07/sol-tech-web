@@ -17,11 +17,11 @@
     <meta property="og:url" content="https://soltech.pe/">
     <meta property="og:title" content="S.O.L. Tech 🏆 | Premio Internacional Jóvenes que Hacen Historia 2026">
     <meta property="og:description" content="Organización juvenil de Cusco galardonada internacionalmente. Desarrollamos tecnología con IA e IoT para el impacto social. Reconocidos por la Universidad Continental (#OrgulloUC).">
-    <meta property="og:image" content="https://i.postimg.cc/zvWxbyfc/780443783-1521994916631040-6905545898642755875-n.jpg">
-    <meta property="og:image:secure_url" content="https://i.postimg.cc/zvWxbyfc/780443783-1521994916631040-6905545898642755875-n.jpg">
-    <meta property="og:image:type" content="image/jpeg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
+    <meta property="og:image" content="https://i.postimg.cc/hvJsZPc7/Logo-Circular-Blanco.png">
+    <meta property="og:image:secure_url" content="https://i.postimg.cc/hvJsZPc7/Logo-Circular-Blanco.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="192">
+    <meta property="og:image:height" content="192">
     <meta property="og:image:alt" content="S.O.L. Tech - Premio Internacional Jóvenes que Hacen Historia 2026">
     <meta property="og:site_name" content="S.O.L. Tech">
     <meta property="og:locale" content="es_PE">
@@ -33,18 +33,18 @@
     <meta name="twitter:creator" content="@RenzoCostaP">
     <meta name="twitter:title" content="S.O.L. Tech 🏆 | Premio Internacional Jóvenes que Hacen Historia 2026">
     <meta name="twitter:description" content="Organización juvenil de Cusco galardonada internacionalmente. Innovación con IA e IoT para el impacto social.">
-    <meta name="twitter:image" content="https://i.postimg.cc/zvWxbyfc/780443783-1521994916631040-6905545898642755875-n.jpg">
+    <meta name="twitter:image" content="https://i.postimg.cc/hvJsZPc7/Logo-Circular-Blanco.png">
     <meta name="twitter:image:alt" content="S.O.L. Tech - Premio Internacional 2026">
     
     <!-- ========== FAVICON ========== -->
-    <link rel="icon" type="image/png" sizes="16x16" href="https://i.postimg.cc/3xwx0Zxc/752313269-2915248165482863-8486423233747818306-n.jpg">
-    <link rel="icon" type="image/png" sizes="32x32" href="https://i.postimg.cc/3xwx0Zxc/752313269-2915248165482863-8486423233747818306-n.jpg">
-    <link rel="icon" type="image/png" sizes="192x192" href="https://i.postimg.cc/3xwx0Zxc/752313269-2915248165482863-8486423233747818306-n.jpg">
-    <link rel="apple-touch-icon" href="https://i.postimg.cc/3xwx0Zxc/752313269-2915248165482863-8486423233747818306-n.jpg">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://i.postimg.cc/hvJsZPc7/Logo-Circular-Blanco.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://i.postimg.cc/hvJsZPc7/Logo-Circular-Blanco.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="https://i.postimg.cc/hvJsZPc7/Logo-Circular-Blanco.png">
+    <link rel="apple-touch-icon" href="https://i.postimg.cc/hvJsZPc7/Logo-Circular-Blanco.png">
     
     <!-- ========== PWA MANIFEST ========== -->
     <link rel="manifest" href="manifest.json">
-    <meta name="theme-color" content="#090d16">
+    <meta name="theme-color" content="#061a36">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     
@@ -63,23 +63,24 @@
     
     <style>
         :root {
-            --bg-dark: #090d16;
-            --bg-light: #f0f4ff;
-            --card-bg: rgba(20, 27, 44, 0.75);
+            --bg-dark: #061a36;
+            --bg-light: #eef5fb;
+            --card-bg: rgba(11, 45, 91, 0.6);
             --card-bg-light: rgba(255, 255, 255, 0.9);
-            --accent-purple: #8b5cf6;
-            --accent-cyan: #06b6d4;
-            --accent-pink: #ec4899;
-            --accent-yellow: #fbbf24;
+            --accent-purple: #0A6FD0;   /* ahora es el azul del degradado */
+            --accent-cyan: #05ABD6;
+            --accent-pink: #F9AB16;     /* ahora es el amarillo del sol */
+            --accent-yellow: #F9AB16;
             --accent-green: #34d399;
-            --accent-gold: #ffd700;
+            --accent-gold: #F9AB16;
+            --navy: #0B2D5B;
             --text-main: #f8fafc;
             --text-dark: #0a0e1a;
             --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
         }
 
         [data-theme="light"] {
-            --bg-dark: #f0f4ff;
+            --bg-dark: #eef5fb;
             --card-bg: rgba(255, 255, 255, 0.85);
             --text-main: #0a0e1a;
             --text-dark: #0a0e1a;
@@ -110,7 +111,7 @@
         }
 
         .navbar-custom {
-            background: rgba(9, 13, 22, 0.85);
+            background: rgba(6, 26, 54, 0.85);
             backdrop-filter: blur(12px);
             border-bottom: 1px solid rgba(255, 255, 255, 0.08);
             z-index: 1030;
@@ -187,14 +188,14 @@
 
         /* Tarjeta de Premio Dorada */
         .premio-card {
-            background: linear-gradient(135deg, rgba(255, 215, 0, 0.1), rgba(139, 92, 246, 0.15));
+            background: linear-gradient(135deg, rgba(249, 171, 22, 0.1), rgba(10, 111, 208, 0.15));
             border: 2px solid var(--accent-gold);
-            box-shadow: 0 0 60px rgba(255, 215, 0, 0.1);
+            box-shadow: 0 0 60px rgba(249, 171, 22, 0.1);
         }
 
         .premio-card:hover {
             border-color: var(--accent-gold);
-            box-shadow: 0 0 80px rgba(255, 215, 0, 0.2);
+            box-shadow: 0 0 80px rgba(249, 171, 22, 0.2);
             transform: translateY(-10px);
         }
 
@@ -222,7 +223,7 @@
             opacity: 0.9;
             transform: scale(1.03);
             color: #000;
-            box-shadow: 0 10px 25px rgba(255, 215, 0, 0.4);
+            box-shadow: 0 10px 25px rgba(249, 171, 22, 0.4);
         }
 
         .btn-gradient {
@@ -238,7 +239,7 @@
             opacity: 0.9;
             transform: scale(1.03);
             color: #fff;
-            box-shadow: 0 10px 25px rgba(139, 92, 246, 0.4);
+            box-shadow: 0 10px 25px rgba(10,111,208, 0.4);
         }
 
         .btn-outline-custom {
@@ -316,7 +317,7 @@
         .achievement-card:hover {
             transform: translateY(-5px);
             border-color: var(--accent-cyan);
-            box-shadow: 0 10px 30px rgba(139, 92, 246, 0.2);
+            box-shadow: 0 10px 30px rgba(10,111,208, 0.2);
         }
         .achievement-card .icon {
             font-size: 3rem;
@@ -325,7 +326,7 @@
         }
         .achievement-card.gold {
             border-color: var(--accent-gold);
-            background: linear-gradient(135deg, rgba(255, 215, 0, 0.08), rgba(139, 92, 246, 0.08));
+            background: linear-gradient(135deg, rgba(249, 171, 22, 0.08), rgba(10,111,208, 0.08));
         }
         .achievement-card.gold .icon {
             color: var(--accent-gold);
@@ -360,7 +361,7 @@
         .premio-item {
             border-radius: 16px;
             overflow: hidden;
-            border: 2px solid rgba(255, 215, 0, 0.3);
+            border: 2px solid rgba(249, 171, 22, 0.3);
             transition: var(--transition);
             cursor: pointer;
             position: relative;
@@ -373,7 +374,7 @@
         .premio-item:hover {
             transform: scale(1.05);
             border-color: var(--accent-gold);
-            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.3);
+            box-shadow: 0 10px 30px rgba(249, 171, 22, 0.3);
         }
         .premio-item img {
             width: 100%;
@@ -433,7 +434,7 @@
         }
         .team-card:hover .avatar {
             transform: scale(1.05);
-            box-shadow: 0 0 30px rgba(139, 92, 246, 0.3);
+            box-shadow: 0 0 30px rgba(10,111,208, 0.3);
         }
         .team-card .social-links a {
             color: rgba(255,255,255,0.5);
@@ -467,7 +468,7 @@
         }
         .chatbot-toggle:hover {
             transform: scale(1.1);
-            box-shadow: 0 15px 40px rgba(139, 92, 246, 0.5);
+            box-shadow: 0 15px 40px rgba(10,111,208, 0.5);
         }
         .chatbot-toggle .pulse-ring {
             position: absolute;
@@ -845,7 +846,7 @@
         .screenshot-item:hover {
             transform: scale(1.03);
             border-color: var(--accent-cyan);
-            box-shadow: 0 10px 30px rgba(139, 92, 246, 0.3);
+            box-shadow: 0 10px 30px rgba(10,111,208, 0.3);
         }
         .screenshot-item img {
             width: 100%;
@@ -946,6 +947,23 @@
         .share-btn:hover {
             transform: translateY(-3px) scale(1.05);
         }
+
+        /* Logo: el isotipo es azul marino, así que va sobre fondo claro */
+        .brand-logo { height: 42px; width: 42px; background:#fff; border-radius:50%; padding:4px; object-fit:contain; margin-right:10px; box-shadow:0 0 0 2px var(--accent-cyan); }
+        .footer-logo { height: 70px; background:#fff; border-radius:14px; padding:8px 14px; }
+
+        /* Sol del logo como detalle */
+        .sun-line { height:4px; border-radius:4px; background:linear-gradient(90deg,var(--accent-cyan),var(--accent-purple),var(--accent-yellow)); }
+
+        /* Sección Yuyay */
+        #yuyay { background: linear-gradient(135deg, rgba(5,171,214,.08), rgba(249,171,22,.08)); }
+        .yuyay-title { font-family:'Plus Jakarta Sans',sans-serif; letter-spacing:4px; }
+        .pilar-card { background:var(--card-bg); border:1px solid rgba(255,255,255,.08); border-radius:18px; padding:22px; height:100%; text-align:center; transition:var(--transition); }
+        .pilar-card:hover { transform:translateY(-6px); border-color:var(--accent-yellow); box-shadow:0 12px 30px rgba(249,171,22,.2); }
+        .pilar-card i { font-size:2.2rem; margin-bottom:10px; color:var(--accent-yellow); }
+        .yuyay-shot { image-rendering:pixelated; }  /* mantiene el look pixel-art nítido */
+        .fase { border-left:3px solid var(--accent-cyan); padding-left:18px; margin-bottom:18px; }
+        .fase.activa { border-color:var(--accent-yellow); }
     </style>
 </head>
 <body>  
@@ -959,9 +977,10 @@
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top navbar-custom">
         <div class="container">
-            <a class="navbar-brand fw-extrabold fs-4" href="#">
-                <i class="fa-solid fa-bolt text-warning me-2"></i>S.O.L. <span class="gradient-text">Tech</span>
-                <span class="badge bg-warning text-dark ms-2 premio-star">🏆 PREMIO 2026</span>
+            <a class="navbar-brand fw-bold fs-4 d-flex align-items-center" href="#">
+                <img src="https://i.postimg.cc/hvJsZPc7/Logo-Circular-Blanco.png" alt="S.O.L. Tech" class="brand-logo">
+                S.O.L.&nbsp;<span class="gradient-text">Tech</span>
+                <span class="badge bg-warning text-dark ms-2 premio-star d-none d-md-inline">🏆 PREMIO 2026</span>
             </a>
             <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
@@ -972,6 +991,7 @@
                     <li class="nav-item"><a class="nav-link" href="#premio">🏆 Premio</a></li>
                     <li class="nav-item"><a class="nav-link" href="#logros">Logros</a></li>
                     <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#yuyay">🎮 Yuyay</a></li>
                     <li class="nav-item"><a class="nav-link" href="#equipo">Equipo</a></li>
                     <li class="nav-item"><a class="nav-link" href="#mapa">Mapa</a></li>
                     <li class="nav-item"><a class="nav-link" href="#prensa">📰 Prensa</a></li>
@@ -996,7 +1016,7 @@
             <i class="fa-solid fa-trophy me-2"></i>🏆 2 PREMIOS NACIONALES + 1 INTERNACIONAL 2026
         </span>
         <h1 class="display-3 fw-bold mb-4">
-            Ingeniería, IA & Hardware <br>para <span class="gradient-text">Transformar el Mundo</span>
+            Ingeniería, IA, Hardware & Videojuegos <br>para <span class="gradient-text">Transformar el Mundo</span>
         </h1>
         <p class="lead text-secondary mx-auto mb-4" style="max-width: 700px;">
             Somos una organización juvenil de Cusco dedicada a crear plataformas web de alto impacto, 
@@ -1049,13 +1069,13 @@
                 </div>
                 <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="300">
                     <div class="glass-card p-4">
-                        <div class="counter-number" data-target="2">0</div>
+                        <div class="counter-number" data-target="3">0</div>
                         <p class="text-secondary">Proyectos Desarrollados</p>
                     </div>
                 </div>
                 <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="400">
                     <div class="glass-card p-4">
-                        <div class="counter-number" data-target="5">0</div>
+                        <div class="counter-number" data-target="8">0</div>
                         <p class="text-secondary">ODS Impactados</p>
                     </div>
                 </div>
@@ -1064,7 +1084,7 @@
     </section>
 
     <!-- ========== SECCIÓN: PREMIO NACIONAL DE LA JUVENTUD ========== -->
-    <section id="premio-nacional" class="py-5" style="background: linear-gradient(135deg, rgba(220, 38, 38, 0.05), rgba(255, 215, 0, 0.08));">
+    <section id="premio-nacional" class="py-5" style="background: linear-gradient(135deg, rgba(220, 38, 38, 0.05), rgba(249, 171, 22, 0.08));">
         <div class="container">
             <div class="text-center mb-5" data-aos="fade-up">
                 <span class="badge bg-danger text-white px-4 py-2 mb-3">
@@ -1112,7 +1132,7 @@
                                 </button>
                             </div>
                             <div class="col-md-5 text-center">
-                                <div style="background: linear-gradient(135deg, rgba(220, 38, 38, 0.1), rgba(255, 215, 0, 0.1)); border-radius: 20px; padding: 30px; border: 2px solid rgba(220, 38, 38, 0.3);">
+                                <div style="background: linear-gradient(135deg, rgba(220, 38, 38, 0.1), rgba(249, 171, 22, 0.1)); border-radius: 20px; padding: 30px; border: 2px solid rgba(220, 38, 38, 0.3);">
                                     <div style="font-size: 5rem; margin-bottom: 10px;">🏆</div>
                                     <h5 class="fw-bold text-danger">PRIMER LUGAR</h5>
                                     <p class="text-secondary small mb-0">Premio Nacional de la Juventud</p>
@@ -1155,7 +1175,7 @@
     </section>
 
     <!-- ========== SECCIÓN: PREMIO NACIONAL "INGENIERÍA QUE TRANSFORMA" ========== -->
-    <section id="premio-ingenieria" class="py-5" style="background: linear-gradient(135deg, rgba(6, 182, 212, 0.05), rgba(139, 92, 246, 0.08));">
+    <section id="premio-ingenieria" class="py-5" style="background: linear-gradient(135deg, rgba(6, 182, 212, 0.05), rgba(10,111,208, 0.08));">
         <div class="container">
             <div class="text-center mb-5" data-aos="fade-up">
                 <span class="badge bg-info text-dark px-4 py-2 mb-3">
@@ -1202,7 +1222,7 @@
                                 </button>
                             </div>
                             <div class="col-md-5 text-center">
-                                <div style="background: linear-gradient(135deg, rgba(6, 182, 212, 0.1), rgba(139, 92, 246, 0.1)); border-radius: 20px; padding: 30px; border: 2px solid rgba(6, 182, 212, 0.3);">
+                                <div style="background: linear-gradient(135deg, rgba(6, 182, 212, 0.1), rgba(10,111,208, 0.1)); border-radius: 20px; padding: 30px; border: 2px solid rgba(6, 182, 212, 0.3);">
                                     <div style="font-size: 5rem; margin-bottom: 10px;">⚙️</div>
                                     <h5 class="fw-bold text-info">INGENIERÍA JOVEN</h5>
                                     <p class="text-secondary small mb-0">Premio Nacional</p>
@@ -1337,7 +1357,7 @@
     </section>
 
     <!-- ========== BANNER: RECONOCIMIENTO OFICIAL UC ========== -->
-    <section class="py-4" style="background: linear-gradient(135deg, rgba(6, 182, 212, 0.08), rgba(139, 92, 246, 0.08));">
+    <section class="py-4" style="background: linear-gradient(135deg, rgba(6, 182, 212, 0.08), rgba(10,111,208, 0.08));">
         <div class="container">
             <div class="glass-card p-4 p-md-5 position-relative overflow-hidden" style="border: 2px solid var(--accent-cyan);" data-aos="zoom-in">
                 <!-- Efecto de brillo decorativo -->
@@ -1910,7 +1930,7 @@
 
                 <!-- Premio Nacional (MÁXIMO GALARDÓN) -->
                 <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="25">
-                    <div class="achievement-card" style="border-color: #dc2626; background: linear-gradient(135deg, rgba(220, 38, 38, 0.08), rgba(255, 215, 0, 0.08));">
+                    <div class="achievement-card" style="border-color: #dc2626; background: linear-gradient(135deg, rgba(220, 38, 38, 0.08), rgba(249, 171, 22, 0.08));">
                         <span class="badge-status award" style="background: #dc2626; color: #fff;"><i class="fa-solid fa-crown me-1"></i>Nacional</span>
                         <div class="icon"><i class="fa-solid fa-landmark" style="color: #dc2626;"></i></div>
                         <h5>Premio Nacional de la Juventud</h5>
@@ -1922,7 +1942,7 @@
 
                 <!-- Premio Ingeniería que Transforma -->
                 <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="10">
-                    <div class="achievement-card" style="border-color: var(--accent-cyan); background: linear-gradient(135deg, rgba(6, 182, 212, 0.08), rgba(139, 92, 246, 0.08));">
+                    <div class="achievement-card" style="border-color: var(--accent-cyan); background: linear-gradient(135deg, rgba(6, 182, 212, 0.08), rgba(10,111,208, 0.08));">
                         <span class="badge-status award" style="background: var(--accent-cyan); color: #000;"><i class="fa-solid fa-gears me-1"></i>Nacional</span>
                         <div class="icon"><i class="fa-solid fa-gears" style="color: var(--accent-cyan);"></i></div>
                         <h5>Premio "Ingeniería que Transforma"</h5>
@@ -2272,6 +2292,96 @@
         </div>
     </section>
 
+    <!-- ========== YUYAY (VIDEOJUEGO) ========== -->
+    <section id="yuyay" class="py-5">
+    <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+        <span class="badge bg-warning text-dark px-4 py-2 mb-3"><i class="fa-solid fa-gamepad me-2"></i>NUEVO PROYECTO · XI FERIA DE PROYECTOS DE INGENIERÍA UC</span>
+        <h2 class="display-3 fw-bold yuyay-title"><span class="gradient-text">YUYAY</span></h2>
+        <p class="lead text-secondary mx-auto" style="max-width:760px">
+            Videojuego narrativo de aventura, accesible y adaptativo, para desarrollar habilidades cognitivas y socioemocionales en niños, con lengua y cultura quechua.
+        </p>
+        <p class="fst-italic gold-text">“Un mundo donde todos pueden aprender, todos pueden jugar y nadie queda atrás”</p>
+        <div class="sun-line mx-auto" style="width:120px"></div>
+        </div>
+
+        <!-- Portada + historia -->
+        <div class="row g-4 align-items-center mb-5">
+        <div class="col-lg-6" data-aos="fade-right">
+            <img src="img/yuyay-1.png" alt="Pantalla principal de Yuyay" class="img-fluid rounded-4 yuyay-shot" style="border:2px solid var(--accent-yellow)">
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+            <span class="text-info fw-bold text-uppercase">La historia</span>
+            <h3 class="fw-bold mb-3">Kusi y los fuegos de <span class="gradient-text">Kawsaypampa</span></h3>
+            <p class="text-secondary">
+            Kusi llega a Kawsaypampa para visitar a su abuela, pero el pueblo es misterioso y sus noches se han vuelto inusualmente largas.
+            Los habitantes guardan relatos sobre antiguos secretos ligados a los fuegos del lugar. El jugador debe explorar, descubrir pistas
+            y hallar respuestas <strong>antes de que la última fogata se extinga</strong>.
+            </p>
+            <div class="d-flex flex-wrap gap-2 mb-3">
+            <span class="badge bg-dark border border-info">Unity 6 · URP 2D</span>
+            <span class="badge bg-dark border border-info">C#</span>
+            <span class="badge bg-dark border border-info">Top-down pixel art</span>
+            <span class="badge bg-dark border border-info">ScriptableObjects</span>
+            <span class="badge bg-dark border border-info">New Input System</span>
+            </div>
+            <button onclick="infoYuyay()" class="btn btn-gold"><i class="fa-solid fa-circle-info me-2"></i>Ver ficha del proyecto</button>
+        </div>
+        </div>
+
+        <!-- 4 pilares -->
+        <div class="text-center mb-4" data-aos="fade-up">
+        <h4 class="fw-bold">Los 4 pilares de <span class="gradient-text">Yuyay</span></h4>
+        </div>
+        <div class="row g-4 mb-5">
+        <div class="col-md-6 col-lg-3" data-aos="flip-up"><div class="pilar-card">
+            <i class="fa-solid fa-book-open"></i><h5>Comprensión lectora</h5>
+            <p class="small text-secondary mb-0">La lectura es parte del gameplay: diálogos, documentos y pistas para avanzar en las misiones.</p></div></div>
+        <div class="col-md-6 col-lg-3" data-aos="flip-up" data-aos-delay="100"><div class="pilar-card">
+            <i class="fa-solid fa-mountain-sun"></i><h5>Quechua y cultura</h5>
+            <p class="small text-secondary mb-0">Vocabulario, tradiciones y patrimonio andino (como el quipu) descubiertos al explorar.</p></div></div>
+        <div class="col-md-6 col-lg-3" data-aos="flip-up" data-aos-delay="200"><div class="pilar-card">
+            <i class="fa-solid fa-hand-holding-heart"></i><h5>Habilidades socioemocionales</h5>
+            <p class="small text-secondary mb-0">Empatía y toma de decisiones: las acciones tienen consecuencias narrativas, no “respuestas correctas”.</p></div></div>
+        <div class="col-md-6 col-lg-3" data-aos="flip-up" data-aos-delay="300"><div class="pilar-card">
+            <i class="fa-solid fa-universal-access"></i><h5>Accesibilidad</h5>
+            <p class="small text-secondary mb-0">Enfoque <em>Accessibility-First</em>: subtítulos, texto ajustable, audio independiente y menos presión temporal.</p></div></div>
+        </div>
+
+        <!-- Capturas -->
+        <div class="text-center mb-4" data-aos="fade-up"><h4 class="fw-bold">Capturas del <span class="gradient-text">prototipo</span></h4></div>
+        <div class="screenshot-gallery mb-5">
+        <div class="screenshot-item" data-aos="zoom-in" onclick="verImagenGrande('img/yuyay-2.png','Kawsaypampa — el pueblo')"><img class="yuyay-shot" src="img/yuyay-2.png" alt="Pueblo"><div class="overlay"><small>El pueblo de Kawsaypampa</small></div></div>
+        <div class="screenshot-item" data-aos="zoom-in" data-aos-delay="100" onclick="verImagenGrande('img/yuyay-3.png','Sistema de diálogos')"><img class="yuyay-shot" src="img/yuyay-3.png" alt="Diálogo"><div class="overlay"><small>Diálogos y decisiones</small></div></div>
+        <div class="screenshot-item" data-aos="zoom-in" data-aos-delay="200" onclick="verImagenGrande('img/yuyay-4.png','Puzzle del Quipu')"><img class="yuyay-shot" src="img/yuyay-4.png" alt="Quipu"><div class="overlay"><small>Puzzle del Quipu</small></div></div>
+        <div class="screenshot-item" data-aos="zoom-in" data-aos-delay="300" onclick="verImagenGrande('img/yuyay-5.png','Escape del templo')"><img class="yuyay-shot" src="img/yuyay-5.png" alt="Templo"><div class="overlay"><small>Escape del templo</small></div></div>
+        </div>
+
+        <!-- Evaluación + ODS + expansión -->
+        <div class="row g-4">
+        <div class="col-lg-4" data-aos="fade-up"><div class="glass-card p-4 h-100">
+            <h5><i class="fa-solid fa-clipboard-check text-info me-2"></i>Evaluación</h5>
+            <p class="small text-secondary">Piloto de percepción con una muestra estimada de <strong>30 estudiantes</strong> del programa educativo de La Merced, sobre los 4 pilares.</p>
+            <span class="badge bg-warning text-dark">En proceso de recolección</span>
+        </div></div>
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100"><div class="glass-card p-4 h-100">
+            <h5><i class="fa-solid fa-bullseye text-info me-2"></i>ODS</h5>
+            <p class="small text-secondary mb-2"><strong>ODS 4</strong> Educación de calidad · <strong>ODS 10</strong> Reducción de desigualdades · <strong>ODS 11</strong> Comunidades sostenibles (patrimonio cultural).</p>
+        </div></div>
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200"><div class="glass-card p-4 h-100">
+            <h5><i class="fa-solid fa-route text-info me-2"></i>Proyección</h5>
+            <div class="fase activa"><strong>Fase 1 · Cusco</strong><br><small class="text-secondary">Contenido andino y piloto con niños.</small></div>
+            <div class="fase"><strong>Fase 2 · Perú</strong><br><small class="text-secondary">Costa, Sierra y Amazonía.</small></div>
+            <div class="fase"><strong>Fase 3 · Latinoamérica</strong><br><small class="text-secondary">Nuevos idiomas e historias.</small></div>
+        </div></div>
+        </div>
+
+        <p class="text-center text-secondary small mt-4 mb-0">
+        Equipo: Renzo Costa · Brian Villavicencio · Oscar Vergara · Shara Trinidad — Docente asesor: Nick Eugeny Pumasupa Paro
+        </p>
+    </div>
+    </section>
+
     <!-- ========== GALERÍA ========== -->
     <section class="py-5" style="background: rgba(0,0,0,0.1);">
         <div class="container">
@@ -2397,7 +2507,7 @@
                 <div class="col-md-4" data-aos="zoom-in-up" data-aos-delay="100">
                     <div class="team-card">
                         <div class="avatar">
-                            <img src="https://ui-avatars.com/api/?name=Renzo+Costa&background=8b5cf6&color=fff&size=120&font-size=0.5" alt="Renzo Costa">
+                            <img src="https://ui-avatars.com/api/?name=Renzo+Costa&background=0A6FD0&color=fff&size=120&font-size=0.5" alt="Renzo Costa">
                         </div>
                         <h5 class="fw-bold">Renzo Costa Paucarmayta</h5>
                         <p class="text-info small fw-bold">Lead Developer & Founder</p>
@@ -2622,6 +2732,7 @@
         <div class="container">
             <div class="row align-items-center text-center text-md-start">
                 <div class="col-md-4 mb-3 mb-md-0">
+                    <p class="text-info fw-bold text-uppercase" style="letter-spacing:3px">Tecnología con propósito social</p>
                     <h4 class="fw-bold"><i class="fa-solid fa-bolt text-warning me-2"></i>S.O.L. <span class="gradient-text">Tech</span></h4>
                     <p class="text-secondary small mb-0">Soluciones On-Line Tecnológicas — Cusco, Perú.</p>
                     <p class="text-secondary small">Fundado: 10 de noviembre de 2025</p>
@@ -2889,7 +3000,7 @@
 
             const pulsarIcon = L.divIcon({
                 className: 'custom-pulse-icon',
-                html: `<div style="width:20px;height:20px;background:#8b5cf6;border-radius:50%;box-shadow:0 0 0 0 rgba(139,92,246,0.7);animation:pulse 1.5s infinite;border:2px solid #fff;"></div>
+                html: `<div style="width:20px;height:20px;background:#0A6FD0;border-radius:50%;box-shadow:0 0 0 0 rgba(139,92,246,0.7);animation:pulse 1.5s infinite;border:2px solid #fff;"></div>
                        <style>@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(139,92,246,0.7);}70%{box-shadow:0 0 0 15px rgba(139,92,246,0);}100%{box-shadow:0 0 0 0 rgba(139,92,246,0);}}</style>`,
                 iconSize: [20, 20],
                 iconAnchor: [10, 10]
@@ -2977,9 +3088,9 @@
                 title: 'Visión S.O.L. Tech',
                 text: 'Combinamos software, hardware y pensamiento altruista para construir soluciones digitales que protejan a los más vulnerables.',
                 icon: 'info',
-                background: '#141b2c',
+                background: '#0b2447',
                 color: '#fff',
-                confirmButtonColor: '#8b5cf6'
+                confirmButtonColor: '#0A6FD0'
             });
         }
 
@@ -2998,7 +3109,7 @@
                     </div>
                 `,
                 icon: 'success',
-                background: '#141b2c',
+                background: '#0b2447',
                 color: '#fff',
                 confirmButtonColor: '#ffd700'
             });
@@ -3008,9 +3119,9 @@
             Swal.fire({
                 title: titulo,
                 html: `<img src="${url}" style="width:100%; max-height:500px; object-fit:contain; border-radius:12px;">`,
-                background: '#141b2c',
+                background: '#0b2447',
                 color: '#fff',
-                confirmButtonColor: '#8b5cf6',
+                confirmButtonColor: '#0A6FD0',
                 width: '90%',
                 maxWidth: '800px'
             });
@@ -3027,11 +3138,26 @@
                     <p><b>Aliados:</b> Hospital Regional (R.D. N° 160-2026)</p>
                 </div>`,
                 icon: 'success',
-                background: '#141b2c',
+                background: '#0b2447',
                 color: '#fff',
                 confirmButtonColor: '#06b6d4'
             });
         }
+
+        function infoYuyay() {
+            Swal.fire({
+                title: '🎮 Yuyay — Videojuego Narrativo',
+                html: `<div class="text-start">
+                <p><b>📚 Evento:</b> XI Feria de Proyectos de Ingeniería – UC Cusco</p>
+                <p><b>🕹️ Categoría:</b> Desarrollo de Software y Aplicaciones – Videojuegos</p>
+                <p><b>🛠️ Tecnologías:</b> Unity 6, URP 2D, C#, New Input System, Audio Mixer</p>
+                <p><b>🎯 ODS:</b> 4, 10, 11</p>
+                <p><b>👩‍🏫 Asesor:</b> Nick Eugeny Pumasupa Paro</p>
+                <p><b>🧪 Evaluación:</b> en proceso (≈30 estudiantes, La Merced)</p>
+                </div>`,
+                icon: 'info', background: '#0b2447', color: '#fff', confirmButtonColor: '#F9AB16'
+            });
+            }
 
         function infoNexus() {
             Swal.fire({
@@ -3043,7 +3169,7 @@
                     <p><b>Soporte:</b> Español y Quechua</p>
                 </div>`,
                 icon: 'success',
-                background: '#141b2c',
+                background: '#0b2447',
                 color: '#fff',
                 confirmButtonColor: '#06b6d4'
             });
@@ -3056,7 +3182,7 @@
                     title: 'Error',
                     text: 'Ingresa un correo válido.',
                     icon: 'error',
-                    background: '#141b2c',
+                    background: '#0b2447',
                     color: '#fff'
                 });
                 return;
@@ -3065,9 +3191,9 @@
                 title: '¡Suscripción exitosa!',
                 text: 'Gracias por unirte a nuestra comunidad.',
                 icon: 'success',
-                background: '#141b2c',
+                background: '#0b2447',
                 color: '#fff',
-                confirmButtonColor: '#8b5cf6'
+                confirmButtonColor: '#0A6FD0'
             });
             document.getElementById('newsletterEmail').value = '';
         }
@@ -3079,16 +3205,16 @@
                 inputPlaceholder: 'Tu correo electrónico',
                 showCancelButton: true,
                 confirmButtonText: 'Enviar',
-                background: '#141b2c',
+                background: '#0b2447',
                 color: '#fff',
-                confirmButtonColor: '#8b5cf6'
+                confirmButtonColor: '#0A6FD0'
             }).then((result) => {
                 if (result.isConfirmed) {
                     Swal.fire({
                         title: '¡Mensaje Recibido!',
                         text: 'Te contactaremos pronto.',
                         icon: 'success',
-                        background: '#141b2c',
+                        background: '#0b2447',
                         color: '#fff'
                     });
                 }
@@ -3164,9 +3290,9 @@
                     title: '¡Enlace copiado!',
                     text: 'Comparte nuestra página con tus contactos.',
                     icon: 'success',
-                    background: '#141b2c',
+                    background: '#0b2447',
                     color: '#fff',
-                    confirmButtonColor: '#8b5cf6',
+                    confirmButtonColor: '#0A6FD0',
                     timer: 2000,
                     timerProgressBar: true
                 });
@@ -3182,9 +3308,9 @@
                     title: '¡Enlace copiado!',
                     text: 'Comparte nuestra página con tus contactos.',
                     icon: 'success',
-                    background: '#141b2c',
+                    background: '#0b2447',
                     color: '#fff',
-                    confirmButtonColor: '#8b5cf6',
+                    confirmButtonColor: '#0A6FD0',
                     timer: 2000,
                     timerProgressBar: true
                 });
@@ -3236,7 +3362,7 @@
                     </div>
                 `,
                 icon: 'success',
-                background: '#141b2c',
+                background: '#0b2447',
                 color: '#fff',
                 confirmButtonColor: '#dc2626',
                 width: '90%',
@@ -3263,7 +3389,7 @@
                     </div>
                 `,
                 icon: 'success',
-                background: '#141b2c',
+                background: '#0b2447',
                 color: '#fff',
                 confirmButtonColor: '#06b6d4',
                 width: '90%',
@@ -3300,9 +3426,9 @@
                                 title: '¡Mensaje enviado! 🎉',
                                 text: 'Gracias por contactarnos. Te responderemos pronto.',
                                 icon: 'success',
-                                background: '#141b2c',
+                                background: '#0b2447',
                                 color: '#fff',
-                                confirmButtonColor: '#8b5cf6'
+                                confirmButtonColor: '#0A6FD0'
                             });
                             form.reset();
                         } else {
@@ -3314,9 +3440,9 @@
                             title: 'Error',
                             text: 'Hubo un problema al enviar el mensaje. Intenta de nuevo.',
                             icon: 'error',
-                            background: '#141b2c',
+                            background: '#0b2447',
                             color: '#fff',
-                            confirmButtonColor: '#8b5cf6'
+                            confirmButtonColor: '#0A6FD0'
                         });
                     })
                     .finally(() => {
